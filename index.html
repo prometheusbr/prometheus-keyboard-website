@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Prometheus: Keyboard</title>
+  <style>
+    :root {
+      --bg: #050807;
+      --card: #0b110e;
+      --border: #1d2e26;
+      --text: #f4f7f5;
+      --muted: #8a9b93;
+      --accent: #10b981;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      background: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      line-height: 1.65;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 32px 16px;
+    }
+    .wrap {
+      width: 100%;
+      max-width: 620px;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 32px 26px;
+    }
+    h1 {
+      font-size: 2rem;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      margin-bottom: 10px;
+    }
+    .br {
+      background: linear-gradient(90deg, #009b3a, #ffd700, #ffffff);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+    p {
+      color: var(--muted);
+      font-size: 0.98rem;
+      margin-bottom: 22px;
+    }
+    .links {
+      display: grid;
+      gap: 10px;
+    }
+    a.btn {
+      display: block;
+      text-decoration: none;
+      color: var(--text);
+      background: #111a16;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 13px 16px;
+      font-weight: 600;
+      font-size: 0.95rem;
+      transition: border-color 0.15s ease;
+    }
+    a.btn:hover { border-color: var(--accent); }
+    a.btn.discord {
+      background: #101422;
+      border-color: #2a355c;
+      color: #8ea1e1;
+    }
+    footer {
+      margin-top: 22px;
+      font-size: 0.8rem;
+      color: #5c6a63;
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <h1><span class="br">Prometheus:</span> Keyboard</h1>
+    <p>Teclado para Android feito no Brasil. Correção inteligente, temas personalizáveis, área de transferência com proteção de senhas e navegador integrado.</p>
+
+    <div class="links">
+      <a class="btn" href="privacidade.html">Política de Privacidade</a>
+      <a class="btn" href="termos.html">Termos de Serviço</a>
+      <a class="btn discord" href="https://discord.gg/RRT9yXrK2B" target="_blank" rel="noopener noreferrer">Entrar no Servidor do Discord</a>
+    </div>
+
+    <footer>Prometheus: Keyboard © 2026. Todos os direitos reservados.</footer>
+  </main>
+</body>
+</html>
